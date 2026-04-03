@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+}
+
+nav {
+  background: #1e5bd7;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header {
+  background: linear-gradient(to right, #1e5bd7, #00aaff);
+  color: white;
+  padding: 30px;
+}
+
+.author img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.grafika {
+  margin: 20px;
+}
+
+.grafika img {
+  width: 500px;
+  max-width: 90%;
+}
+
+.grafika p {
+  font-weight: bold;
+}
+.profil {
+  width: 250px;        
+  height: auto;        
+  border-radius: 50%;  
+  display: block;
+  margin: 0 auto 20px; 
+  object-fit: cover;   
+}
+nav {
+  background: #1e5bd7;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width:100px; 
+  margin-right: 20px; 
+}
+
+
